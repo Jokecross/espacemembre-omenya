@@ -77,7 +77,7 @@ function Bienvenue({ prenom, onSuivant }) {
       </h1>
 
       <p className="mt-4 text-[15px] leading-relaxed">
-        Ton accès est ouvert. Ici, tu trouves les modules vidéo de ta formation et ton parcours de
+        Ton accès est ouvert. Ici, tu trouves les modules vidéo de ta formation et ton parcours de{' '}
         {JOURS_PROGRAMME} jours pour construire ton outil Orbite avec l'IA.
       </p>
 

@@ -284,7 +284,7 @@ function CarteModule({ id, module: m, numero, raison, prochaine }) {
       <div id={id} className="tuile verrou">
         <div className="couverture">
           <span className="numero">{num}</span>
-          <span className="coin pill pill-muted">{videos}</span>
+          {total > 0 && <span className="coin pill pill-muted">{videos}</span>}
           <span className="action rond-etat border border-line-strong text-muted">
             <Icone nom="cadenas" taille={16} />
           </span>
